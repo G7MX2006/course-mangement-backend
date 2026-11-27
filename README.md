@@ -4,7 +4,7 @@ A structured learning platform powered by YouTube. Instructors build ordered cou
 
 The platform does not host videos: it stores YouTube links only and embeds the player.
 
-📄 [Project presentation (PDF)](docs/Course_Management_System_MongoDB.pdf)
+
 
 ## The Problem
 
